@@ -11,6 +11,7 @@
 - **[💻 08. CLI & Automation](08.-CLI-and-Automation-Guide)**
 - **[🐳 09. Self-Hosting & Plugins](09.-Self-Hosting-and-Plugins)**
 - **[❓ 10. FAQ & Troubleshooting](10.-FAQ-and-Troubleshooting)**
+- **[🔒 11. Reverse Proxy & HTTPS](11.-Reverse-Proxy-Setup-Guide)**
 
 ---
 **Resources**

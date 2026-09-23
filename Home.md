@@ -91,6 +91,7 @@ Browse the chapters below or use the sidebar on the right to navigate:
 | **08** | [**CLI & Automation**](08.-CLI-and-Automation-Guide) | Comprehensive `ws` CLI manual: Authentication, task CRUD, status moves, polymorphic entity links, diagrams as code, and CI/CD automation recipes. |
 | **09** | [**Self-Hosting & Plugins**](09.-Self-Hosting-and-Plugins) | Production Docker Compose, PostgreSQL 16 tuning, Nginx reverse proxy SSL configuration, security controls (`SSO_SECRET`, `ALLOW_LOCAL_CONNECTIONS`), and Extism WebAssembly plugins. |
 | **10** | [**FAQ & Troubleshooting**](10.-FAQ-and-Troubleshooting) | Common operational questions, CORS/WebAuthn gotchas, cache memory tuning, runner connectivity, and database migration. |
+| **11** | [**Reverse Proxy & HTTPS**](11.-Reverse-Proxy-Setup-Guide) | Complete reverse proxy configurations: Caddy auto-TLS, Nginx with SSE & WebSockets, Traefik, Apache HTTPD, Mobile PWA asset routing, and private backend port isolation. |
 
 ---
 
